@@ -1,0 +1,774 @@
+/* basics css */
+* {
+  box-sizing: border-box;
+  padding   : 0;
+  margin    : 0;
+}
+
+body {
+  font-family: EXO, sans-serif;
+}
+
+img {
+  width    : 100%;
+  max-width: 100%;
+  height   : auto;
+  display  : block;
+}
+
+a {
+  text-decoration: none;
+  text-transform : capitalize;
+  color          : unset;
+}
+
+li {
+  list-style: none;
+  display   : inline-block;
+}
+
+ul {
+  padding-left: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin : 0;
+  padding: 0;
+}
+
+::selection {
+  color           : #111;
+  background-color: #ffd15b;
+}
+
+/* basics css */
+
+/* Header */
+header {
+  position: fixed;
+  right   : 8%;
+  left    : 8%;
+  top     : 10px;
+  z-index : 1000;
+}
+
+.navbar {
+  border          : 2px solid #000;
+  border-radius   : 16px;
+  background-color: aliceblue;
+}
+
+.navbar .navbar-brand span {
+  color: #ff6900;
+}
+
+.navbar .collapse .navbar-nav .nav-item .nav-link:hover {
+  color: #ff6900;
+}
+
+.navbar .btn-nav .btn {
+  padding         : 9px;
+  background-color: #ffd15b;
+  border          : 2px solid #000;
+  border-radius   : 25px;
+  transition      : all .2s;
+}
+
+.navbar .btn-nav .btn:hover {
+  transform: translate(5px, 5px);
+}
+
+/* Header */
+
+/* start  main  */
+/* section hero*/
+/* .Box1 {
+  background-color: #fff085;
+  border          : 2px solid #000;
+  padding         : 50px 0;
+}
+
+.Box1 .cardBox1 {
+  display        : flex;
+  flex-wrap      : nowrap;
+  justify-content: center;
+  align-items    : center;
+  padding        : 69px 0;
+}
+
+.Box1 .cardBox1 .Box1-content {
+  width: 40%;
+}
+
+.Box1 .cardBox1 .Box1-content h2 {
+  font-size    : 40px;
+  max-width    : min-content;
+  line-height  : 45px;
+  text-shadow  : 3px 3px #000c;
+  margin-bottom: 10px;
+}
+
+.Box1 .cardBox1 .Box1-content h2 .red {
+  color: red;
+}
+
+.Box1 .cardBox1 .Box1-content h2 .blue {
+  color: blue;
+}
+
+.Box1 .cardBox1 .Box1-content p {
+  max-width    : 69%;
+  font-size    : 17px;
+  margin-bottom: 10px;
+  background   : #FFF;
+  padding      : 12px 24px;
+  border       : 1px solid;
+  box-shadow   : 3px 3px #000;
+}
+
+.Box1 .cardBox1 .btn-content .btn {
+  padding     : 10px 24px;
+  font-weight : bolder;
+  background  : black;
+  color       : #fff;
+  border      : 4px solid #000;
+  margin-right: 15px;
+  box-shadow  : 5px 5px 0 black;
+  transition  : all .2s ease-in-out;
+
+}
+
+.Box1 .cardBox1 .btn-content .btn.watch {
+  padding    : 10px 24px;
+  font-weight: bolder;
+  background : #fff;
+  color      : #000;
+  border     : 4px solid #000;
+}
+
+.Box1 .cardBox1 .btn-content .btn:hover {
+  transform : translate(5px, 5px);
+  box-shadow: 0 0 0 black;
+}
+
+.Box1 .cardBox1 .Box1-image {
+  position  : relative;
+  width     : 25%;
+  transform : rotate(8deg);
+  border    : 6px solid black;
+  box-shadow: 8px 8px 0 black;
+  background: white;
+  transition: all .2s;
+}
+
+
+.Box1 .cardBox1 .Box1-image .featured-badge {
+  position      : absolute;
+  top           : -25px;
+  right         : -25px;
+  background    : red;
+  color         : white;
+  font-weight   : bold;
+  padding       : 8px 20px;
+  transform     : rotate(10deg);
+  border        : 4px solid black;
+  font-size     : 14px;
+  letter-spacing: 1px;
+}
+
+.Box1 .cardBox1 .Box1-content .featured-badge.traning {
+  background   : black;
+  box-shadow   : 5px 5px 0 black;
+  color        : #FFF;
+  display      : inline-block;
+  margin-bottom: 27px;
+  padding      : 12px;
+  transform    : rotate(-5deg);
+} */
+
+.hero {
+  padding         : 79px 0;
+  background-color: #fff085;
+  border-bottom   : 3px solid #000;
+}
+
+.hero .card-info {
+  padding: 30px;
+}
+
+.hero .card-info h1 {
+  text-shadow: 3px 3px #000C;
+  font-weight: 900;
+  font-size  : 70px;
+  color      : #000;
+}
+
+.hero .card-info h1 .red {
+  color: red;
+}
+
+.hero .card-info h1 .blue {
+  color: blue;
+}
+
+.hero .card-info p {
+  padding         : 18px;
+  background-color: aliceblue;
+  box-shadow      : 3px 3px#000c;
+  border          : 2px solid #000;
+  font-size       : 24px;
+  font-weight     : 500;
+}
+
+.hero .card-info .btn-card-info {
+  margin: 20px 0;
+}
+
+.hero .card-info .btn-card-info .btn {
+  padding         : 12px 24px;
+  background-color: #000;
+  border          : 2px solid #000;
+  color           : #fff;
+  border-radius   : 0;
+  font-size       : 24px;
+  font-weight     : 600;
+  margin-right    : 25px;
+  box-shadow      : 5px 5px #000;
+  transition      : all .1s;
+}
+
+.hero .card-info .btn-card-info .btn:hover {
+  box-shadow: 0px 0px #000;
+  transform : translate(5px, 5px);
+}
+
+.hero .card-info .btn-card-info .btn.btn-watch {
+  background-color: #ffffff;
+  color           : #000000;
+  border          : 3px solid;
+}
+
+.hero .card-img {
+  display        : flex;
+  justify-content: center;
+  align-items    : center;
+  padding        : 60px 0;
+  position       : relative;
+
+}
+
+.hero .card-img::before {
+  content         : "FEATURED";
+  position        : absolute;
+  background-color: red;
+  padding         : 8px 16px;
+  z-index         : 999;
+  font-weight     : 600;
+  box-shadow      : 3px 3px #000C;
+  top             : 44px;
+  right           : 66px;
+  transform       : rotate(20deg);
+  border          : 1px solid #000;
+  color           : #fff;
+}
+
+.hero .card-img .img {
+  overflow  : hidden;
+  box-shadow: 6px 6px #000c;
+  border    : 3px solid;
+  transform : rotate(3deg);
+  width     : 70%;
+}
+
+
+
+.hero .card-img .img img {
+  transform: scale(1.2);
+}
+
+/* section hero */
+
+
+/* section latest */
+.latest {
+  padding: 79px 0;
+}
+
+.latest .text-card {
+  margin-bottom: 20px;
+}
+
+.latest .text-card h2 {
+  text-transform: capitalize;
+  font-weight   : 900;
+  font-size     : 45px;
+}
+
+.latest .text-card p {
+  padding         : 8px 15px;
+  background-color: #000;
+  color           : #ffff;
+  font-weight     : 600;
+  box-shadow      : 3px 3px #000c;
+  transform       : rotate(4deg);
+}
+
+.latest .card-left {
+  padding: 0 56px 0;
+
+}
+
+.latest .card-left .card {
+  border       : 4px solid #000;
+  border-radius: 0;
+  padding      : 10px;
+  box-shadow   : 4px 4px #000c;
+  transition   : all .2s ease-in-out;
+}
+
+.latest .card-left .card:hover {
+  transform : translate(-2px, -2px);
+  box-shadow: 6px 6px #000;
+}
+
+.latest .card-left .card .card-img {
+  height: 155px;
+}
+
+.latest .card-left .card .card-body .card-title {
+  font-size  : 22px;
+  font-weight: 700;
+  transition : all .2s;
+}
+
+.latest .card-left .card:hover .card-body .card-title {
+  color: red;
+}
+
+.latest .card-left .card .card-body .card-text {
+  font-size: 15px;
+  margin   : 20px 0;
+}
+
+.latest .card-left .card .card-body ul li {
+  /* margin-right: 20px; */
+  font-size  : 12px;
+  font-weight: bolder;
+}
+
+.latest .card-left .card-btn .btn {
+  padding         : 12px 24px;
+  background-color: #000;
+  border          : 2px solid #000;
+  color           : #fff;
+  border-radius   : 0;
+  font-size       : 24px;
+  font-weight     : 600;
+  margin-right    : 25px;
+  box-shadow      : 5px 5px #000;
+  transition      : all .1s;
+}
+
+.latest .card-left .card-btn .btn:hover {
+  box-shadow: 0px 0px #000;
+  transform : translate(5px, 5px);
+}
+
+.latest .card-right {
+  border    : 3px solid;
+  padding   : 30px;
+  box-shadow: 3px 3px #000c;
+}
+
+.latest .card-right .traning h3 {
+  margin-bottom: 25px;
+  font-weight  : 800;
+}
+
+.latest .card-right .traning .content span {
+  margin-right: 20px;
+  font-size   : 31px;
+  font-weight : 700;
+  color       : red;
+}
+
+.latest .card-right .traning .content:nth-of-type(2) span {
+  color: rgb(8, 0, 255);
+}
+
+.latest .card-right .traning .content:nth-of-type(3) span {
+  color: rgb(225, 0, 255);
+}
+
+.latest .card-right .traning .content .content-box h5 {
+  font-weight: 800;
+  font-size  : 18px;
+}
+
+.latest .card-right .traning .content .content-box {
+  font-size: 13px;
+}
+
+.latest .card-right-category {
+  border    : 3px solid;
+  padding   : 30px;
+  box-shadow: 3px 3px #000c;
+}
+
+.latest .card-right-category .category h3 {
+  margin-bottom: 25px;
+  font-weight  : 800;
+}
+
+.latest .card-right-category .category ul li {
+  margin-bottom   : 15px;
+  padding         : 13px 18px;
+  font-weight     : 600;
+  border          : 2px solid #000C;
+  background-color: rgb(254, 249, 194);
+  transition      : all .2s ease-in-out;
+}
+
+.latest .card-right-category .category ul li:hover {
+  transform : translate(-2px, -2px);
+  box-shadow: 6px 6px #000;
+}
+
+.latest .card-right-category .category ul li:nth-child(2) {
+  background-color: #dcfce7;
+}
+
+.latest .card-right-category .category ul li:nth-child(3) {
+  background-color: #fda5d6;
+}
+
+.latest .card-right-category .category ul li:nth-child(4) {
+  background-color: #dbeafe;
+}
+
+.latest .card-right-category .category ul li:nth-child(5) {
+  background-color: #dab2ff;
+}
+
+/* section latest */
+
+
+
+
+/* section Authors */
+.Authors {
+  background-color: #ffd230;
+  padding         : 79px 0;
+}
+
+.Authors .card-info {
+  margin    : 20px 0;
+  text-align: center;
+  position  : relative;
+
+}
+
+.Authors .card-info::after {
+  content         : "";
+  position        : absolute;
+  background-color: #000C;
+  width           : 110px;
+  height          : 7px;
+  right           : 50%;
+  bottom          : -20%;
+  left            : 46%;
+}
+
+.Authors .card-info h2 {
+  margin-bottom: 20px;
+  font-weight  : 800;
+  font-size    : 40px;
+}
+
+.Authors .card-detels {
+  background-color: #fef9c2;
+  border          : 4px solid #000c;
+  box-shadow      : 6px 6px #000c;
+  padding         : 30px;
+  text-align      : center;
+  transition      : all .2s ease-in;
+}
+
+.Authors .card-detels:hover {
+  transform : translate(-4px, -4px);
+  box-shadow: 6px 6px #000;
+}
+
+.Authors .card-detels .card-img {
+  width : 30%;
+  margin: 0 auto;
+}
+
+.Authors .card-detels .card-name {
+  margin: 20px 0;
+}
+
+.Authors .card-detels .card-name h3 {
+  font-weight  : 800;
+  margin-bottom: 15px;
+  transition   : all .2s;
+}
+
+.Authors .card-detels:hover .card-name h3 {
+  color: #E1306C;
+}
+
+.Authors .card-detels .card-name span {
+  color: #525252;
+}
+
+.Authors .card-detels .card-name p {
+  margin   : 20px 0;
+  font-size: 20px;
+}
+
+.Authors .card-detels .card-icon ul li {
+  border          : 2px solid #000;
+  color           : #fff;
+  background-color: #000;
+  font-size       : 20px;
+  margin          : 0 20px;
+  padding         : 4px;
+  transition      : all .2s;
+}
+
+.Authors .card-detels .card-icon ul li:hover {
+  transform : translate(-2px, -2px);
+  box-shadow: 4px 4px #000;
+}
+
+.Authors .card-detels .card-icon ul li:nth-child(1):hover {
+  background-color: #E1306C;
+  border-color    : #E1306C;
+}
+
+.Authors .card-detels .card-icon ul li:nth-child(2):hover {
+  background-color: #0077b5;
+  border-color    : #0077b5;
+}
+
+.Authors .card-detels .card-icon ul li:nth-child(3):hover {
+  background-color: #1DA1F2;
+  border-color    : #1DA1F2;
+}
+
+
+
+/* section Authors */
+
+
+
+/* section REBELLION */
+.rebellion {
+  padding         : 79px 0;
+  background-color: #fff;
+}
+
+.rebellion .card-left h2 {
+  font-size    : 37px;
+  font-weight  : 800;
+  margin-bottom: 30px;
+}
+
+.rebellion .card-left .detels {
+  padding      : 20px;
+  font-size    : 21px;
+  border       : 2px solid;
+  box-shadow   : 3px 3px #000c;
+  font-weight  : 600;
+  margin-bottom: 30px;
+}
+
+.rebellion .card-left ul li {
+  display        : flex;
+  justify-content: flex-start;
+  align-items    : center;
+  margin-bottom  : 20px;
+}
+
+.rebellion .card-left ul li span {
+  background  : red;
+  padding     : 13px;
+  margin-right: 30px;
+  color       : aliceblue;
+  border      : 2px solid #000c;
+}
+
+.rebellion .card-left ul li p {
+  font-size  : 20px;
+  font-weight: 600;
+}
+
+.rebellion .card-left .btn-card {
+  margin-top: 30px;
+}
+
+.rebellion .card-left .btn-card .btn {
+  padding         : 24px 48px;
+  background-color: #000;
+  border          : 2px solid #000;
+  color           : #fff;
+  border-radius   : 0;
+  font-size       : 24px;
+  font-weight     : 600;
+  margin-right    : 25px;
+  box-shadow      : 5px 5px #000;
+  transition      : all .1s;
+}
+
+.rebellion .card-left .btn-card .btn:hover {
+  box-shadow: 0px 0px #000;
+  transform : translate(5px, 5px);
+}
+
+.rebellion .card-right {
+  border    : 4px solid #000;
+  box-shadow: 6px 6px #000c;
+  padding   : 30px;
+}
+
+.rebellion .card-right h2 {
+  font-size    : 30px;
+  font-weight  : 800;
+  margin-bottom: 30px;
+}
+
+.rebellion .card-right .card-right-info {
+  padding: 20px;
+  border : 2px solid #000c;
+}
+
+.rebellion .card-right .card-right-info p {
+  font-weight  : 600;
+  margin-bottom: 20px;
+}
+
+.rebellion .card-right .card-right-info .img-info {
+  display        : flex;
+  justify-content: flex-start;
+  align-items    : center;
+}
+
+.rebellion .card-right .card-right-info .img-info .card-img {
+  width       : 15%;
+  margin-right: 20px;
+}
+
+/* section REBELLION */
+
+
+
+
+/* end  main  */
+
+
+
+/* start footer */
+.footer {
+  padding         : 79px 0;
+  color           : #ffff;
+  background-color: #000000;
+}
+
+.footer .card-left .card-top {
+  display    : flex;
+  align-items: center;
+}
+
+.footer .card-left .card-top span {
+  padding         : 11px;
+  margin-right    : 20px;
+  background-color: #fff;
+  color           : #000c;
+  font-size       : 36px;
+}
+
+.footer .card-left .card-top h2 {
+  font-weight: 700;
+}
+
+.footer .card-left p {
+  font-size : 16px;
+  margin-top: 30px;
+}
+
+.footer .card-center h2 {
+  font-weight: 700;
+  margin     : 20px 0;
+}
+
+.footer .card-center ul li {
+  display      : block;
+  margin-bottom: 20px;
+  transition   : all .2s;
+  cursor       : pointer;
+}
+
+.footer .card-center ul li:hover {
+  color: #ffd230;
+}
+
+.footer .card-right h2 {
+  margin     : 20px 0;
+  font-weight: 600;
+}
+
+.footer .card-right p {
+  font-size    : 20px;
+  margin-bottom: 20px;
+}
+
+.footer .card-right form {
+  display       : flex;
+  flex-direction: column;
+}
+
+.footer .card-right form input {
+  padding         : 18px;
+  background-color: transparent;
+  border          : 2px solid #fff;
+  margin-bottom   : 20px;
+}
+
+.footer .card-right form .btn {
+  padding         : 18px;
+  background-color: #ffdf20;
+  border-radius   : 0;
+  font-weight     : 700;
+  transition      : all .2s;
+  color           : #000000;
+}
+
+.footer .card-right form .btn:hover {
+  transform: translate(4px, 4px);
+  color    : #000000;
+}
+
+.footer-bottom {
+  margin-top: 20px;
+  border-top: 3px solid #ffff;
+  padding   : 40px 0;
+}
+
+.footer-bottom ul li {
+  margin-right: 20px;
+  cursor      : pointer;
+  transition  : all .2s;
+}
+
+.footer-bottom ul li:hover {
+  color: #ffd15b;
+}
+
+/* end footer */
